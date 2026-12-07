@@ -1,0 +1,3 @@
+/* Styling tambahan khusus admin (Tabel Manajemen Akun, Form Buat Postingan, Panel Notifikasi) */
+.table-wrap { border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.photo-box--outline { background: #fff; border: 1.5px solid var(--ink); }
